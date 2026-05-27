@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Машинист Ласточки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui">
+            <div id="money">Деньги: <span id="money-value">0</span> руб.</div>
+            <div id="station">Станция: <span id="station-name">Начало маршрута</span></div>
+        </div>
+
+        <div id="track">
+            <div id="train" class="es2g">
+                <div class="carriage"></div>
+                <div class="carriage"></div>
+                <div class="carriage"></div>
+            </div>
+            <div class="station" id="station1">Станция 1</div>
+            <div class="station" id="station2">Станция 2</div>
+            <div class="station" id="station3">Станция 3</div>
+        </div>
+
+        <div id="controls">
+            <button id="accelerate">Газ</button>
+            <button id="brake">Тормоз</button>
+            <button id="doors">Открыть двери</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
